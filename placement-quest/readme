@@ -1,0 +1,252 @@
+# Placement Quest
+
+## Hackathon Project Documentation
+
+**Placement Quest** is a gamified placement-preparation platform that turns aptitude, reasoning, verbal ability, coding, and interview preparation into an interactive adventure.
+
+> **Tagline:** Learn. Laugh. Play. Get Placed.
+
+## 1. Problem Statement
+
+Many students prepare for campus placements using disconnected PDFs, repetitive quizzes, and passive video lessons. This creates three common problems:
+
+- Students lose motivation during long preparation sessions.
+- They do not receive a clear picture of their weak topics.
+- Practice does not feel similar to the pressure of a real placement test.
+
+Students need a preparation experience that is structured, measurable, engaging, and easy to use.
+
+## 2. Our Solution
+
+Placement Quest combines learning content, timed practice, game mechanics, and progress analytics in one browser-based application.
+
+The player travels through different placement-preparation zones, studies a topic, answers timed questions, earns XP, unlocks achievements, and fights topic-based bosses. The application encourages regular practice while showing the learner exactly where improvement is needed.
+
+## 3. Target Users
+
+- College students preparing for campus placements
+- Fresh graduates preparing for aptitude and coding tests
+- Students practicing HR and technical interview questions
+- Training and placement departments looking for an engaging practice tool
+
+## 4. Main Features
+
+### Learning zones
+
+The world map is divided into five preparation areas:
+
+- Aptitude Arena
+- Logical Reasoning Forest
+- Verbal Village
+- Coding Castle
+- Interview City
+
+Each zone contains focused topics such as percentages, probability, number series, grammar, data structures, algorithms, HR questions, and technical interview questions.
+
+### Interactive learning
+
+Each topic includes:
+
+- A short concept explanation
+- Formula or key idea where applicable
+- Worked examples or preparation steps
+- A small practice activity
+- Character dialogue to make the lesson memorable
+
+### Timed quizzes
+
+- Each question has a 30-second time limit.
+- Correct answers award XP.
+- Quick answers receive additional rewards.
+- Wrong answers reduce hearts and show the correct answer with an explanation.
+- Answer choices are shuffled to prevent memorization by position.
+
+### Mini-games
+
+Different topics can be practiced through fast mini-game formats, including:
+
+- Speed challenges
+- Pizza percentage challenges
+- Bug-finding challenges
+- Generic topic quizzes
+
+### Boss battles
+
+Each zone has a boss battle. Players answer questions to damage the boss while protecting their own HP. This creates a high-pressure practice mode similar to a competitive test.
+
+### Daily challenge
+
+The daily challenge selects questions from all five categories. It encourages balanced preparation instead of focusing only on a student's strongest subject.
+
+### Progress and gamification
+
+The game tracks:
+
+- XP and player level
+- Streaks and longest streak
+- Total questions attempted
+- Correct and wrong answers
+- Fast answers
+- Topic accuracy
+- Combo score
+- Boss victories
+- Achievements
+- Readiness percentage
+
+### Weak-topic recommendations
+
+The dashboard identifies topics that have low accuracy or have not been attempted. These topics appear together in a review panel so the learner can quickly choose what to study next.
+
+### Persistent progress
+
+Progress is stored locally in the browser using `localStorage`. A student can close and reopen the application without losing their name, XP, topic progress, achievements, or streak data.
+
+## 5. Typical User Flow
+
+```text
+Open the app
+    |
+    v
+Intro loading screen
+    |
+    v
+Main dashboard
+    |
+    +--> Review recommended weak topics
+    |
+    +--> Enter World Map
+    |       |
+    |       +--> Select a preparation zone
+    |       +--> Select a topic
+    |       +--> Learn, Play, or start a Mini Game
+    |
+    +--> Daily Challenge
+    |
+    +--> Boss Battle
+    |
+    +--> Profile, Achievements, or Leaderboard
+```
+
+## 6. Technology Used
+
+- **HTML5** for the application structure
+- **CSS3** for responsive layout, animations, themes, cards, progress bars, and game feedback
+- **Vanilla JavaScript** for game state, navigation, scoring, timers, question selection, and rendering
+- **HTML Canvas** for the animated background particles
+- **Browser localStorage** for saving player progress
+
+The application does not require a backend, database, login system, or external API for the current demo.
+
+## 7. Project Structure
+
+```text
+placement-quest/
+|-- index.html       Application screens and page shell
+|-- style.css        Visual design, responsive layout, and animations
+|-- game.js          Game engine, navigation, scoring, timers, and state
+|-- questions.js     Placement question database and explanations
+|-- README.md        Hackathon documentation
+```
+
+## 8. How to Run
+
+### Option A: Open directly
+
+Open `placement-quest/index.html` in a modern browser.
+
+### Option B: Run a local server
+
+From the project folder, run one of these commands:
+
+```bash
+python -m http.server 8000
+```
+
+Then open:
+
+```text
+http://localhost:8000
+```
+
+A local server is recommended for a consistent browser experience.
+
+## 9. Innovation and Uniqueness
+
+Placement Quest is different from a normal question bank because it combines preparation and motivation in the same workflow:
+
+1. **Learning becomes a journey:** topics are organized as zones instead of a long list of chapters.
+2. **Practice has pressure:** the 30-second timer and hearts simulate test conditions.
+3. **Feedback is immediate:** every mistake reveals the correct answer and explanation.
+4. **Progress is actionable:** weak-topic recommendations tell the learner what to revise next.
+5. **Preparation stays balanced:** daily challenges draw questions from multiple placement categories.
+6. **Competition improves consistency:** XP, combos, streaks, achievements, bosses, and leaderboards encourage repeated practice.
+
+## 10. Expected Impact
+
+Placement Quest can help students:
+
+- Build a consistent daily preparation habit
+- Improve speed and accuracy under time pressure
+- Discover weak subjects earlier
+- Practice both technical and non-technical placement skills
+- Reduce anxiety by making preparation more interactive
+- Track measurable progress before placement season
+
+For institutions, the same concept can later support department-level dashboards, mentor monitoring, and customized question sets.
+
+## 11. Demo Presentation Script
+
+### Opening
+
+"Placement preparation is important, but traditional preparation is often passive and difficult to track. Placement Quest turns preparation into an interactive game where every topic becomes a challenge and every improvement becomes visible."
+
+### Demonstration sequence
+
+1. Open the application and show the player dashboard.
+2. Point out XP, level, streak, readiness, and daily missions.
+3. Open the World Map and select a zone.
+4. Open a topic and show the learning explanation.
+5. Start a quiz and demonstrate the 30-second timer.
+6. Answer one question correctly to show XP and combo feedback.
+7. Answer one question incorrectly to show the explanation panel.
+8. Return to the dashboard and show the weak-topic review panel.
+9. Open a boss battle to demonstrate the competitive mode.
+10. Show the profile and achievement progress.
+
+### Closing
+
+"Placement Quest makes preparation more consistent by combining knowledge, practice, feedback, and motivation in a single lightweight browser application."
+
+## 12. Future Scope
+
+- User accounts and cloud synchronization
+- College or department leaderboards
+- Teacher and placement-cell dashboards
+- Adaptive difficulty using larger performance datasets
+- AI-generated explanations and personalized study plans
+- Multiplayer quiz rooms
+- Company-specific preparation tracks
+- Mobile or Progressive Web App support
+- Accessibility improvements including keyboard-first navigation and screen-reader optimization
+
+## 13. Known Demo Limitations
+
+The current hackathon version is intentionally lightweight:
+
+- Progress is stored only in the current browser.
+- The leaderboard uses local demo data.
+- Questions are stored in a static JavaScript database.
+- There is no server-side authentication or synchronization.
+
+These limitations make the project easy to run and demonstrate while leaving a clear path for production expansion.
+
+## 14. Conclusion
+
+Placement Quest transforms placement preparation from a passive study task into an engaging, measurable, and repeatable experience. By combining educational content with timed gameplay and personalized progress feedback, it helps students prepare with more focus and consistency.
+
+
+
+basic  questions:
+
+https://chatgpt.com/s/t_6a87489e11b08191a870c4f4a5cdc487
+

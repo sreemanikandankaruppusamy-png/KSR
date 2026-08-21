@@ -1,0 +1,96 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Placement Quest - Learn. Laugh. Play. Get Placed.</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<canvas id="bg-canvas"></canvas>
+
+<button class="global-back-button btn btn-back" id="global-back-button" type="button" aria-label="Go back" onclick="Game.goBack()">← Back</button>
+
+<!-- INTRO SCREEN -->
+<div class="intro-screen" id="intro-screen">
+  <div class="intro-title">🚀 PLACEMENT QUEST</div>
+  <div class="intro-sub">Learn. Laugh. Play. Get Placed.</div>
+  <div class="intro-loading">
+    <div class="loading-fill" id="introLoadFill"></div>
+  </div>
+  <div class="loading-text">Loading... 0%</div>
+</div>
+
+<!-- MAIN MENU SCREEN -->
+<div class="screen" id="screen-main">
+  <div class="scrollable" id="main-menu-content"></div>
+</div>
+
+<!-- WORLD MAP SCREEN -->
+<div class="screen" id="screen-world">
+  <div class="scrollable" id="world-map-content"></div>
+</div>
+
+<!-- TOPIC LIST SCREEN -->
+<div class="screen" id="screen-topics">
+  <div class="scrollable" id="topics-content"></div>
+</div>
+
+<!-- LEARN SCREEN -->
+<div class="screen" id="screen-learn">
+  <div class="scrollable" id="learn-content"></div>
+</div>
+
+<!-- QUIZ GAME SCREEN -->
+<div class="screen" id="screen-game">
+  <div class="scrollable" id="game-content"></div>
+</div>
+
+<!-- MINI GAME SCREEN -->
+<div class="screen" id="screen-minigame">
+  <div class="scrollable" id="minigame-content"></div>
+</div>
+
+<!-- BATTLE SCREEN -->
+<div class="screen" id="screen-battle">
+  <div class="scrollable" id="battle-content"></div>
+</div>
+
+<!-- PROFILE SCREEN -->
+<div class="screen" id="screen-profile">
+  <div class="scrollable" id="profile-content"></div>
+</div>
+
+<!-- ACHIEVEMENTS SCREEN -->
+<div class="screen" id="screen-achievements">
+  <div class="scrollable" id="achievements-content"></div>
+</div>
+
+<!-- LEADERBOARD SCREEN -->
+<div class="screen" id="screen-leaderboard">
+  <div class="scrollable" id="leaderboard-content"></div>
+</div>
+
+<!-- DAILY CHALLENGE SCREEN -->
+<div class="screen" id="screen-daily">
+  <div class="scrollable" id="daily-content"></div>
+</div>
+
+<!-- OVERLAYS -->
+<div class="overlay" id="overlay-levelup"></div>
+<div class="overlay" id="overlay-achievement"></div>
+<div class="overlay" id="overlay-quiz-result"></div>
+<div class="overlay" id="overlay-battle-result"></div>
+<div class="overlay" id="overlay-minigame-result"></div>
+<div class="overlay" id="overlay-streak-warning"></div>
+
+<!-- CONFETTI -->
+<div id="confetti-container"></div>
+
+<!-- SCRIPTS -->
+<script src="questions.js"></script>
+<script src="game.js"></script>
+
+</body>
+</html>
